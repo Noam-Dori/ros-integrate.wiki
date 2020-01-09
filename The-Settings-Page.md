@@ -43,4 +43,43 @@ This will open the same dialog and offer similar capabilities.
 
 # Section: Environment
 
+This section takes care the ROS environment used at the core of the plugin for finding everything needed for the plugin to function.
+
+## ROS Path
+*Added in 0.1.3*
+
+This is the path to the root of the installed ROS directory.
+This path is usually `/opt/ros/<version>` but people have different settings, thus, the directory could be installed elsewhere.
+This path field is set automatically using the environment variable `$ROS_ROOT`. 
+However, the two are not the same: ROS Path is the grandparent of the ROS root, 
+which points to the cmake of the core ROS package. This value is set in `.bashrc` with the command `source /opt/ros/<version>/setup.bash`. 
+If this value is not set, the IDE cannot know where any installed ROS package is located, and must be set manually.
+
+## Workspace path
+*Added in 0.1.4*
+
+this is the path to your catkin workspace, the root folder containing all ros packages, build files, etc. 
+It is the direct parent of a hidden file called `.catkin_workspace`.
+This path field does not use any environment variable, but rather searches for a folder that contains a `.catkin_workspace` file within the project.
+If the project does not have such a file, the plugin will try to guess where it is (and potentially fail). 
+You will then need to set it manually as well.
+
+## Additional Package Paths
+*Added in 0.1.4*
+
+This is a colon-separated list of paths to all ROS packages outside of the workspace. 
+As of ROS kinetic, using additional sources outside of the workspace is not recommended ROS practice, 
+though the feature is available nonetheless.
+Additional package paths is the value of the environment variable `$ADDITIONAL_PACKAGE_PATH`. 
+This path list field is optional, and can be left empty.
+
 # Section: Plugin Specific
+
+This section contains configurations that are used for specific functions of the plugin and do not exist outside of it.
+
+## Excluded XML Files
+*Added in 0.1.5*
+
+This is a colon-separated list of paths to potential package.xml files that you wish to not be considered ROS package XML files.
+This can be used to tell the plugin which folders are NOT ROS packages.
+You can either modify this list manually or use the intentions in each package.xml file to automatically add/remove files from this list.
