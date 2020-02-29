@@ -70,7 +70,7 @@ You will then need to set it manually as well.
 This is a colon-separated list of paths to all ROS packages outside of the workspace. 
 As of ROS kinetic, using additional sources outside of the workspace is not recommended ROS practice, 
 though the feature is available nonetheless.
-Additional package paths is the value of the environment variable `$ADDITIONAL_PACKAGE_PATH`. 
+Additional package paths uses the environment variable `$ROS_PACKAGE_PATH` and subtracts the workspace path and ros path from it.
 This path list field is optional, and can be left empty.
 
 # Section: Plugin Specific
