@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ROS">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../ros/kinetic" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

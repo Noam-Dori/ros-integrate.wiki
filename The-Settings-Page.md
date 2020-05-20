@@ -1,6 +1,6 @@
 The settings page, found under `Settings->Languages & Frameworks->ROS`, 
 provides all configurations modifiable by the user for the plugin. 
-Most of these configurations are set automatically by the plugin, but it can be useful to know more about them. 
+The plugin sets most of these configurations automatically, but learning about these configurations can be helpful. 
 Each IntelliJ project has its own ROS Settings page.
 # General Layout
 ![settings in 0.1.5](images/settings_0.1.5.png)
@@ -8,7 +8,7 @@ The settings page is made of multiple sections with several types of fields:
 
 ## Path
 ![path field](images/path.png)
-path fields are a text component that contains a global path to a specific resource, usually a folder.
+path fields are a text components that contain a global path to a specific resource, usually a folder.
 These fields can be modified in two ways:
 
 1. Directly changing the text component. This changes the path to whatever you wrote, 
@@ -21,7 +21,7 @@ from there you have multiple ways to find the disk resource you are looking for.
 ## Path List
 ![path list field](images/path_list.png)
 path fields are also text component, but their text component represents multiple paths. 
-This field component is built of multiple paths. Each entry is split from the other paths by a colon. 
+This field component contains of multiple paths. Colons act as delimiters between these entries. 
 The Plugin can detect the special colons used in windows drives.
 There are 3 ways to modify path lists:
 
@@ -32,7 +32,7 @@ This will open the following dialog:
 ![list dialog](images/list_editor.png)
 Using this dialog you can add and remove entries using ![+ button](images/add.png) and ![- button](images/remove.png) respectively, 
 but you can also use ![duplicate button](images/duplicate.png) to duplicate existing entries. 
-However, there is a bug where you need to unselect and then reselect an entry to access the ![- button](images/remove.png),
+However, there is a bug where you need to un-select and then reselect an entry to access the ![- button](images/remove.png),
 ![duplicate button](images/duplicate.png),![browse button](images/browse.png) actions. 
 This component takes care of the list part but will not validate each entry in the list.
 
@@ -50,10 +50,10 @@ This section takes care the ROS environment used at the core of the plugin for f
 
 This is the path to the root of the installed ROS directory.
 This path is usually `/opt/ros/<version>` but people have different settings, thus, the directory could be installed elsewhere.
-This path field is set automatically using the environment variable `$ROS_ROOT`. 
+The environment variable `$ROS_ROOT` sets the value of this field automatically.
 However, the two are not the same: ROS Path is the grandparent of the ROS root, 
-which points to the cmake of the core ROS package. This value is set in `.bashrc` with the command `source /opt/ros/<version>/setup.bash`. 
-If this value is not set, the IDE cannot know where any installed ROS package is located, and must be set manually.
+which points to the cmake of the core ROS package. Running the command `source /opt/ros/<version>/setup.bash` sets this value, which usually happens in the `.bashrc` file.
+If this value is empty, the IDE will not be able to locate any installed ROS package.
 
 ## Workspace path
 *Added in 0.1.4*
@@ -68,8 +68,8 @@ You will then need to set it manually as well.
 *Added in 0.1.4*
 
 This is a colon-separated list of paths to all ROS packages outside of the workspace. 
-As of ROS kinetic, using additional sources outside of the workspace is not recommended ROS practice, 
-though the feature is available nonetheless.
+As of ROS kinetic, it is bad practice to use additional sources outside of the workspace, 
+even though the feature is still available.
 Additional package paths uses the environment variable `$ROS_PACKAGE_PATH` and subtracts the workspace path and ros path from it.
 This path list field is optional, and can be left empty.
 
@@ -83,3 +83,18 @@ This section contains configurations that are used for specific functions of the
 This is a colon-separated list of paths to potential package.xml files that you wish to not be considered ROS package XML files.
 This can be used to tell the plugin which folders are NOT ROS packages.
 You can either modify this list manually or use the intentions in each package.xml file to automatically add/remove files from this list.
+
+## License Details Preference
+*Added in 0.1.6*
+
+This dictates what information you will get when CTRL+Clicking a license in the package.xml file or choosing to open it in the browser.
+There are two options: Summary, and Official.
+
+**Summary** will link you to visual outline of the license, courtesy of [tl;drlegal](https://tldrlegal.com/).
+This can help you get the basic idea behind the dos and don'ts of the license.
+
+**Official** will link you to an official trusted source of the license. For open source licenses, this will be the
+[open source initiative](https://opensource.org/). These sites will contain the full text of the license.
+If you want to be sure you are not violating the license, you should use the official text of the license and not its summary.
+
+The summary option is on by default.
