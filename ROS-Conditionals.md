@@ -12,7 +12,7 @@ $PYTHON_VERSION == 3
 ```
 will only evaluate to `TRUE` if the python version is 3, and would turn off their associated tag if the python version used is 2.
 
-#Using conditionals in your system
+# Using conditionals in your system
 
 in any dependency tag (or build_type, group_depend, member_of_group tags), add a new attribute: condition, 
 and in it the condition expression.
@@ -28,7 +28,7 @@ Since ROS2 replaces the rospy package with the rclpy package, we could add anoth
 ```
 and with those two alternating conditions, we made sure some python client library is used no matter the ROS version.
 
-##Available tokens
+## Available tokens
 * comparison operators: `==`,`!=`,`<`,`<=`,`>=`,`>`.
   These operators run a string comparison between the two inputs and return `TRUE`/`FALSE`.
   For example, `A == B` yields `FALSE`, `2 < 3` yields `TRUE`, but because of string comparison, `2 >= 10` also returns `TRUE`.
