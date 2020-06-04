@@ -2,6 +2,10 @@
   <dictionary name="theNO">
     <words>
       <w>drlegal</w>
+      <w>noetic</w>
+      <w>rclpy</w>
+      <w>rospy</w>
+      <w>xnor</w>
     </words>
   </dictionary>
 </component>
