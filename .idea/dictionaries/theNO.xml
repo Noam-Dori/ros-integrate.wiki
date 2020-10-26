@@ -4,6 +4,7 @@
       <w>drlegal</w>
       <w>noetic</w>
       <w>rclpy</w>
+      <w>roscpp</w>
       <w>rospy</w>
       <w>xnor</w>
     </words>
