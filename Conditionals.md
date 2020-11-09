@@ -2,7 +2,7 @@ Sometimes a package needs to work in multiple environments, like different pytho
 This is especially true now, when moving from ROS melodic which uses python 2 to ROS noetic which uses python 3.
 
 To make this move more smooth for those who wish to use the package, the latest ROS package.xml format offers a unique feature:
-**ROS Conditionals**
+**Conditionals**
 
 Conditionals are attributes you can attach to a dependency (and other) tags that 
 disable their associated tag if they evaluate as false.

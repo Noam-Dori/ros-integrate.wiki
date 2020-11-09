@@ -11,7 +11,7 @@ This update extends the basic package.xml functionality added by version 0.1.5 w
   - annotations for badly formed sub-tags (like a non-empty tag, duplicate, etc.) with fixes
   - deprecation tag causes any packages that depends on the marked package to be marked via an inspection
   - several inspections to make sure the `<metapackage>` tag is used correctly
-- Basic format 3 features:
+- basic format 3 features:
   - the documentation type of licenses is now configurable; you can choose between the official documentation 
     and the simplified documentation.
   - autocompletion for license file attribute in format 3, and an annotation (with a fix) if the license requires a file.
@@ -72,10 +72,10 @@ This update introduces key features like the ROS Settings tab and support for "c
 allowing for deeper understanding of messages in the project.
 
 This update upgrades the package model and adds a new configuration tab:
-- Special configurations for ROS and the plugin can be changed from the "ROS Settings",
+- special configurations for ROS and the plugin can be changed from the "ROS Settings",
   available from the settings menu under **Language and Frameworks**
 - the plugin scans the ros home (i.e `/opt/ros/${ROS_VERSION}`) for packages.
-  The plugin will try to guess your ROS path, but you can specify it manually in the ROS settings.
+  the plugin will try to guess your ROS path, but you can specify it manually in the ROS settings.
 - more inspections for packet files
 
 # 0.1.2
@@ -85,7 +85,7 @@ Packages are ROS packages: basic units that contain messages, source files, etc.
 As a result, the plugin now supports:
 - `*.action` files as packet files
 - completion for package name in packet files.
-- Completing message names will append/remove the package prefix if necessary
+- completing message names will append/remove the package prefix if necessary
 - refactoring support for package names (which will rename package prefixes and package directory)
 - move refactoring support
 
