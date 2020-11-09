@@ -77,33 +77,33 @@ This means:
 
 The plugin highlights conditions as if they are their own language. The highlighting scheme is configurable in its own tab.
 
-![ROS conditional highlight settings](images/ros_cond_settings.png)
+![ROS conditional highlight settings](images/conditionals_1.png)
 
 You can also edit the conditions in their own "mini-file" via the "Edit injected fragment" intention.
 
-![ROS condition fragment editor](images/ros_cond_frag.png)
+![ROS condition fragment editor](images/conditionals_2.png)
 
 As expected with any language, when writing a condition, the plugin will match parentheses, 
 suggest completion for the keywords, and suggest all known environment variables when typing a $ sign.
 
-![variable completion in conditions](images/ros_cond_completion.png)
+![variable completion in conditions](images/conditionals_3.png)
 
 In addition, the plugin will annotate the condition if it is malformed and will suggest fixes.
 
-![possible error in conditions](images/ros_cond_error.png)
+![possible error in conditions](images/conditionals_4.png)
 
 The best part about the plugin's condition integration is that it toggles off all tag inspections for tags that contain 
 a condition attribute that returns FALSE. These tags will also be highlighted as disabled, 
 and this highlight color is also configurable.
 
-![a toggled off condition](images/ros_cond_false.png)
+![a toggled off condition](images/conditionals_5.png)
 
 Like other attributes, the plugin will suggest the attribute when applicable and check against the tag name and the 
 manifest format.
 
-![suggesting a ROS condition](images/ros_cond_suggestion.png)
+![suggesting a ROS condition](images/conditionals_6.png)
 
 It will also annotate condition attributes used in formats that do not support it and help you update 
 the file to the newest format.
 
-![condition in lower formats](images/ros_cond_format.png)
+![condition in lower formats](images/conditionals_7.png)

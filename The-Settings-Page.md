@@ -3,23 +3,23 @@ provides all configurations modifiable by the user for the plugin.
 The plugin sets most of these configurations automatically, but learning about these configurations can be helpful. 
 Each IntelliJ project has its own ROS Settings page.
 # General Layout
-![settings in 0.1.5](images/settings_0.1.5.png)
+![settings in 0.1.5](images/the_settings_page_1.png)
 The settings page is made of multiple sections with several types of fields:
 
 ## Path
-![path field](images/path.png)
+![path field](images/the_settings_page_2.png)
 path fields are a text components that contain a global path to a specific resource, usually a folder.
 These fields can be modified in two ways:
 
 1. Directly changing the text component. This changes the path to whatever you wrote, 
 but there will be no validation that the file is valid.
 2. Choosing the path using the resource chooser. To open the chooser, 
-click on the ![... button](images/advanced.png) button. This will open the following dialog:
-![choose folder menu](images/chooser.png)
+click on the ![... button](images/common/advanced.png) button. This will open the following dialog:
+![choose folder menu](images/the_settings_page_3.png)
 from there you have multiple ways to find the disk resource you are looking for.
 
 ## Path List
-![path list field](images/path_list.png)
+![path list field](images/the_settings_page_4.png)
 path fields are also text component, but their text component represents multiple paths. 
 This field component contains of multiple paths. Colons act as delimiters between these entries. 
 The Plugin can detect the special colons used in windows drives.
@@ -27,18 +27,18 @@ There are 3 ways to modify path lists:
 
 1. Directly changing the text component itself. This behaves exactly like the text component, 
 but this time will parse the text into multiple paths. There are no validations for direct modifications.
-2. Using the list editor. To open the list editor click on the ![... button](images/advanced.png) button. 
+2. Using the list editor. To open the list editor click on the ![... button](images/common/advanced.png) button. 
 This will open the following dialog:
-![list dialog](images/list_editor.png)
-Using this dialog you can add and remove entries using ![+ button](images/add.png) and ![- button](images/remove.png) respectively, 
-but you can also use ![duplicate button](images/duplicate.png) to duplicate existing entries. 
-However, there is a bug where you need to un-select and then reselect an entry to access the ![- button](images/remove.png),
-![duplicate button](images/duplicate.png),![browse button](images/browse.png) actions. 
+![list dialog](images/the_settings_page_5.png)
+Using this dialog you can add and remove entries using ![+ button](images/common/add.png) and ![- button](images/common/remove.png) respectively, 
+but you can also use ![duplicate button](images/common/copy.png) to duplicate existing entries. 
+However, there is a bug where you need to un-select and then reselect an entry to access the ![- button](images/common/remove.png),
+![duplicate button](images/common/copy.png),![browse button](images/common/browse.png) actions. 
 This component takes care of the list part but will not validate each entry in the list.
 
 3. Using the resource browser within the list editor. For each entry in the list editor, 
 you can browse the resource using the same browser used for the path fields. To use it, 
-select an entry and click on the ![browse button](images/browse.png) button. 
+select an entry and click on the ![browse button](images/common/browse.png) button. 
 This will open the same dialog and offer similar capabilities.
 
 # Section: Environment

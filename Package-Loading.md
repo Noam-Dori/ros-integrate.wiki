@@ -60,7 +60,7 @@ As of August 6th 2020, there are significantly more C++ developers who use the p
 (3196 CLion users vs 1524 PyCharm Community and 1145 PyCharm Professional users). 
 The decisions made for the plugin must respect both groups.
 
-![Unique Downloads](images/aug6users.png)
+![Unique Downloads](images/package_loading_1.png)
 
 # Limitations on ROS Support
 
