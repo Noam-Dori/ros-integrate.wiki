@@ -3,9 +3,9 @@ and is usually further ahead than the released version.
 
 # Guide - Install ROS Support from Source
 
-1. Get Java SDK 8.
+1. Get Java SDK 17.
 
-   If you already have a JetBrains IDE installed, you should already have Java 8 ready to go.
+   If you already have a JetBrains IDE installed, you should already have Java 17 ready to go.
    If not, [install it](https://www.java.com/en/download/help/download_options.xml)
    You can check if you have java by running `java -version`.
 
